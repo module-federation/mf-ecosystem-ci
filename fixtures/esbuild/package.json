@@ -11,7 +11,7 @@
     "react-dom": "18.3.1"
   },
   "devDependencies": {
-    "@module-federation/esbuild": "^0.0.118",
+    "@module-federation/esbuild": "^0.0.121",
     "@module-federation/runtime": "^2.9.4",
     "@module-federation/webpack-bundler-runtime": "^2.9.4",
     "@playwright/test": "1.64.1",
