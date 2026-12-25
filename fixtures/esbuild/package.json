@@ -16,6 +16,6 @@
     "@module-federation/webpack-bundler-runtime": "^2.9.4",
     "@playwright/test": "1.64.1",
     "es-module-shims": "1.5.17",
-    "esbuild": "0.28.1"
+    "esbuild": "0.28.2"
   }
 }
