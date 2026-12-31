@@ -13,7 +13,7 @@ importers:
         version: 3.0.1
       '@antfu/ni':
         specifier: ^30.6.0
-        version: 30.6.0
+        version: 30.7.0
       '@manypkg/get-packages':
         specifier: ^3.1.0
         version: 3.1.0
@@ -51,8 +51,8 @@ packages:
   '@actions/io@3.0.2':
     resolution: {integrity: sha512-nRBchcMM+QK1pdjO7/idu86rbJI5YHUKCvKs0KxnSYbVe3F51UfGxuZX4Qy/fWlp6l7gWFwIkrOzN+oUK03kfw==}
 
-  '@antfu/ni@30.6.0':
-    resolution: {integrity: sha512-vRZX+aPd9UzUMjsCeH0CR4ldbCwwGaKjbotF7PBRyZdbZRZJz3Em+HXUNaxGWcdajRpTBL1HQ0KECudftPs7CQ==}
+  '@antfu/ni@30.7.0':
+    resolution: {integrity: sha512-Wi0+mq2YZLg5tPgrjrW/rVywggZ3aL0vMxy2NLUcpfg8rTgfGNFpdefN/pZAabWCn67ppLvZ/0FsDXFnvHPrhA==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -376,8 +376,8 @@ packages:
       vite-plus:
         optional: true
 
-  package-manager-detector@1.9.0:
-    resolution: {integrity: sha512-zAMfbta9nPA8AKkA4WdmNAT8R8s6Dk0/xwPsqNnRidMFcLo1YkLuPDTgs2f64XdzS8vbLNnoJ+uUIkgbz7oRHA==}
+  package-manager-detector@1.11.0:
+    resolution: {integrity: sha512-HiGyGKQTLCkHDhTaAMMoxs72r4UeUPJrglRSTrj8QBCFcIQFJVU2jaEt2dMnZbiDFtg/ADjTjQRoXlX2uCrLEg==}
 
   parse-ms@4.0.0:
     resolution: {integrity: sha512-TXfryirbmq34y8QBwgqCVLi+8oA3oWx2eAnSn62ITyEhEYaWRlVZ2DvMM9eZbMs/RfxPu/PK/aBLyGj4IrqMHw==}
@@ -403,8 +403,8 @@ packages:
     resolution: {integrity: sha512-aulFJcD6YK8V1G7iRB5tigAP4TsHBZZrOV8pjV++zdUwmeV8uzbY7yn6h9MswN62adStNZFuCIx4haBnRuMDaw==}
     engines: {node: '>=18'}
 
-  tinyexec@1.4.0:
-    resolution: {integrity: sha512-PV6lIcJQh57aFeJDwx16JNHmgFRh5xguzallrDW1qe8nAghYgr5MKz2K5k7wEyV/ygZhdnIAP8+HZSarHPBCsg==}
+  tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
     engines: {node: '>=18'}
 
   tinyglobby@0.2.17:
@@ -463,11 +463,11 @@ snapshots:
 
   '@actions/io@3.0.2': {}
 
-  '@antfu/ni@30.6.0':
+  '@antfu/ni@30.7.0':
     dependencies:
       fzf: 0.5.2
-      package-manager-detector: 1.9.0
-      tinyexec: 1.4.0
+      package-manager-detector: 1.11.0
+      tinyexec: 1.6.0
       tinyglobby: 0.2.17
 
   '@manypkg/find-root@3.1.0':
@@ -679,7 +679,7 @@ snapshots:
       '@oxlint/binding-win32-ia32-msvc': 1.95.0
       '@oxlint/binding-win32-x64-msvc': 1.95.0
 
-  package-manager-detector@1.9.0: {}
+  package-manager-detector@1.11.0: {}
 
   parse-ms@4.0.0: {}
 
@@ -695,7 +695,7 @@ snapshots:
 
   strip-final-newline@4.0.0: {}
 
-  tinyexec@1.4.0: {}
+  tinyexec@1.6.0: {}
 
   tinyglobby@0.2.17:
     dependencies:
